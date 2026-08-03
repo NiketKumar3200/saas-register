@@ -924,7 +924,7 @@
       // deployment — anyone who can view this page's source can see the key.
       //   Gemini key (free tier):  https://aistudio.google.com/apikey
       //   Anthropic key (paid):    https://console.anthropic.com
-      const DEFAULT_GEMINI_KEY = "AIzaSyBrlQtjA2Oo6EN4r8KIxLG3h-hxPENogkk"; // e.g. "AIzaSy..."
+      const DEFAULT_GEMINI_KEY = process.env.VITE_GEMINI_API_KEY; // e.g. "AIzaSy..."
       const DEFAULT_ANTHROPIC_KEY = ""; // e.g. "sk-ant-api03-..."
       // ────────────────────────────────────────────────────────────────────────
 
